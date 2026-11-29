@@ -1,10 +1,18 @@
 {
-  "updated": 1795930284,
+  "updated": 1795964438,
   "shows": [
     {
       "name": "The AI Daily Brief",
       "feed": "https://anchor.fm/s/f7cac464/podcast/rss",
       "episodes": [
+        {
+          "kind": "audio",
+          "title": "The Personal Software People Are Actually Building With AI",
+          "src": "https://anchor.fm/s/f7cac464/podcast/play/130307405/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-29%2F437899911-44100-2-5e98b94e4420f8.mp3",
+          "type": "audio/mpeg",
+          "date": "2026-11-29T12:33:46+00:00",
+          "duration": "00:22:22"
+        },
         {
           "kind": "audio",
           "title": "AI is Too Big to Fail",
@@ -196,14 +204,6 @@
           "type": "audio/mpeg",
           "date": "2026-11-01T11:52:15+00:00",
           "duration": "00:26:52"
-        },
-        {
-          "kind": "audio",
-          "title": "How the Most AI-Pilled Company in the World Works",
-          "src": "https://anchor.fm/s/f7cac464/podcast/play/128447035/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-30%2F435453145-44100-2-256f1fce3e72d.mp3",
-          "type": "audio/mpeg",
-          "date": "2026-10-30T19:05:17+00:00",
-          "duration": "00:31:01"
         }
       ]
     },
