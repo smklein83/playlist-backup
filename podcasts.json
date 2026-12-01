@@ -1,10 +1,18 @@
 {
-  "updated": 1796018599,
+  "updated": 1796086652,
   "shows": [
     {
       "name": "The AI Daily Brief",
       "feed": "https://anchor.fm/s/f7cac464/podcast/rss",
       "episodes": [
+        {
+          "kind": "audio",
+          "title": "AI Acceleration Controversies",
+          "src": "https://anchor.fm/s/f7cac464/podcast/play/130403137/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-30%2F438028222-44100-2-9e5a9cc9efcb28.mp3",
+          "type": "audio/mpeg",
+          "date": "2026-11-30T20:11:05+00:00",
+          "duration": "00:26:25"
+        },
         {
           "kind": "audio",
           "title": "The Personal Software People Are Actually Building With AI",
@@ -31,7 +39,7 @@
         },
         {
           "kind": "audio",
-          "title": "How to Talk About AI with Your Family",
+          "title": "AI's Difficult Conversations",
           "src": "https://anchor.fm/s/f7cac464/podcast/play/130122747/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-25%2F437646451-44100-2-5bfe36b839b42.mp3",
           "type": "audio/mpeg",
           "date": "2026-11-25T21:41:57+00:00",
@@ -196,14 +204,6 @@
           "type": "audio/mpeg",
           "date": "2026-11-02T17:00:00+00:00",
           "duration": "00:42:42"
-        },
-        {
-          "kind": "audio",
-          "title": "AI Won’t Make Our Minds Useless According to 400 Years of History",
-          "src": "https://anchor.fm/s/f7cac464/podcast/play/128554822/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-1%2F435584507-44100-2-12cd313a5700b.mp3",
-          "type": "audio/mpeg",
-          "date": "2026-11-01T11:52:15+00:00",
-          "duration": "00:26:52"
         }
       ]
     },
@@ -671,6 +671,22 @@
       "episodes": [
         {
           "kind": "audio",
+          "title": "AI’s Threat to Encryption, Leopold’s New Letter, Black Friday Recap | Diet TBPN",
+          "src": "https://media.transistor.fm/10cc7a19/e21f1aa0.mp3",
+          "type": "audio/mpeg",
+          "date": "2026-11-30T16:12:11-08:00",
+          "duration": "2066"
+        },
+        {
+          "kind": "audio",
+          "title": "Cybersecurity Monday, Black Friday Recap, Leopold's Superintelligence Thesis | Jeetu Patel, George Kurtz, Alex Stamos, Evan Reiser, Joe Lin",
+          "src": "https://media.transistor.fm/bdf97263/4fc2336d.mp3",
+          "type": "audio/mpeg",
+          "date": "2026-11-30T13:02:43-08:00",
+          "duration": "8614"
+        },
+        {
+          "kind": "audio",
           "title": "🛍️ Shopify Black Friday Gigastream with Harley Finkelstein | Stéphane de La Faverie, Sara Foster, Chet Kittleson, Max Siegelman, Brian Keller, Sean Frank",
           "src": "https://media.transistor.fm/ff0fd7b7/36bd2d7e.mp3",
           "type": "audio/mpeg",
@@ -852,22 +868,6 @@
           "type": "audio/mpeg",
           "date": "2026-11-11T13:35:01-08:00",
           "duration": "7141"
-        },
-        {
-          "kind": "audio",
-          "title": "Jensen’s Spy Scandal Deepens, Ring’s Flying Security Cam, Anthropic IPO Roadshow | Diet TBPN",
-          "src": "https://media.transistor.fm/923c1722/f710b08d.mp3",
-          "type": "audio/mpeg",
-          "date": "2026-11-10T16:53:58-08:00",
-          "duration": "1981"
-        },
-        {
-          "kind": "audio",
-          "title": "The Name's Huang. Alice Huang. The Markets. Shaken, and Stirred. | Chris Miller, Ed Bolian, Justin Sealy, Christopher Kercher",
-          "src": "https://media.transistor.fm/3c8e14b5/e82ef2d9.mp3",
-          "type": "audio/mpeg",
-          "date": "2026-11-10T13:26:58-08:00",
-          "duration": "7103"
         }
       ]
     },
@@ -1083,6 +1083,14 @@
       "episodes": [
         {
           "kind": "audio",
+          "title": "Louis-Vincent Gave on the New State of US-China Relations",
+          "src": "https://podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/UVBrz8bN8aM2Xe47PEPu/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/8a94442e-5a74-4fa2-8b8d-ae27003a8d6b/3300c717-256d-40b0-80b8-b50d012d7d86/audio.mp3?utm_source=Podcast&in_playlist=982f5071-765c-403d-969d-ae27003a8d83",
+          "type": "audio/mpeg",
+          "date": "2026-11-30T09:00:00+00:00",
+          "duration": "3181"
+        },
+        {
+          "kind": "audio",
           "title": "Isabella Weber's Vision for an Affordability Agenda",
           "src": "https://podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/UVBrz8bN8aM2Xe47PEPu/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/8a94442e-5a74-4fa2-8b8d-ae27003a8d6b/cac23723-26f1-4df3-b177-b50d011072f1/audio.mp3?utm_source=Podcast&in_playlist=982f5071-765c-403d-969d-ae27003a8d83",
           "type": "audio/mpeg",
@@ -1272,14 +1280,6 @@
           "type": "audio/mpeg",
           "date": "2026-10-22T08:00:00+00:00",
           "duration": "3202"
-        },
-        {
-          "kind": "audio",
-          "title": "James Robinson on What It Looks Like When a State is Failing",
-          "src": "https://podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/UVBrz8bN8aM2Xe47PEPu/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/8a94442e-5a74-4fa2-8b8d-ae27003a8d6b/fc8d0d2b-9eb1-4ed2-bdfb-b4e9015241dc/audio.mp3?utm_source=Podcast&in_playlist=982f5071-765c-403d-969d-ae27003a8d83",
-          "type": "audio/mpeg",
-          "date": "2026-10-21T08:00:00+00:00",
-          "duration": "2270"
         }
       ]
     }
