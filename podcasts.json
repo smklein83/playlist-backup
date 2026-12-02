@@ -1,10 +1,18 @@
 {
-  "updated": 1796086652,
+  "updated": 1796173705,
   "shows": [
     {
       "name": "The AI Daily Brief",
       "feed": "https://anchor.fm/s/f7cac464/podcast/rss",
       "episodes": [
+        {
+          "kind": "audio",
+          "title": "OpenAI Says the Future Must Stay in Human Hands",
+          "src": "https://anchor.fm/s/f7cac464/podcast/play/130474180/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-1%2F438127050-44100-2-9bb14fe71d8b78.mp3",
+          "type": "audio/mpeg",
+          "date": "2026-12-01T20:40:31+00:00",
+          "duration": "00:30:20"
+        },
         {
           "kind": "audio",
           "title": "AI Acceleration Controversies",
@@ -196,14 +204,6 @@
           "type": "audio/mpeg",
           "date": "2026-11-03T20:15:43+00:00",
           "duration": "00:26:56"
-        },
-        {
-          "kind": "audio",
-          "title": "How to Deslopify Your AI",
-          "src": "https://anchor.fm/s/f7cac464/podcast/play/128609556/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-2%2F435656622-44100-2-b076fe7f9adb1.mp3",
-          "type": "audio/mpeg",
-          "date": "2026-11-02T17:00:00+00:00",
-          "duration": "00:42:42"
         }
       ]
     },
@@ -419,6 +419,14 @@
       "episodes": [
         {
           "kind": "audio",
+          "title": "My Favorite Novel About A.I. Isn’t Really About A.I.",
+          "src": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/tracking.swap.fm/track/4jdbJYYRKqK96EGqOzQb/nyt.simplecastaudio.com/3026b665-46df-4d18-98e9-d1ce16bbb1df/episodes/12dc2262-a68d-4f82-a0bd-9c9a8da1db9f/audio/128/default.mp3?aid=rss_feed&awCollectionId=3026b665-46df-4d18-98e9-d1ce16bbb1df&awEpisodeId=12dc2262-a68d-4f82-a0bd-9c9a8da1db9f&feed=kEKXbjuJ",
+          "type": "audio/mpeg",
+          "date": "2026-12-01T10:00:00+00:00",
+          "duration": "01:06:30"
+        },
+        {
+          "kind": "audio",
           "title": "The ‘Everywhere, All at Once’ Cybersecurity Crisis",
           "src": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/tracking.swap.fm/track/4jdbJYYRKqK96EGqOzQb/nyt.simplecastaudio.com/3026b665-46df-4d18-98e9-d1ce16bbb1df/episodes/eac3bd0c-a507-497b-b76a-66b39eb39e43/audio/128/default.mp3?aid=rss_feed&awCollectionId=3026b665-46df-4d18-98e9-d1ce16bbb1df&awEpisodeId=eac3bd0c-a507-497b-b76a-66b39eb39e43&feed=kEKXbjuJ",
           "type": "audio/mpeg",
@@ -432,14 +440,6 @@
           "type": "audio/mpeg",
           "date": "2026-11-20T10:00:00+00:00",
           "duration": "00:54:39"
-        },
-        {
-          "kind": "audio",
-          "title": "The Winning Democrat Who Wants to Break Up Political Parties",
-          "src": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/tracking.swap.fm/track/4jdbJYYRKqK96EGqOzQb/nyt.simplecastaudio.com/3026b665-46df-4d18-98e9-d1ce16bbb1df/episodes/ed5c691c-6843-47fc-a41e-932593163be6/audio/128/default.mp3?aid=rss_feed&awCollectionId=3026b665-46df-4d18-98e9-d1ce16bbb1df&awEpisodeId=ed5c691c-6843-47fc-a41e-932593163be6&feed=kEKXbjuJ",
-          "type": "audio/mpeg",
-          "date": "2026-11-17T10:00:00+00:00",
-          "duration": "01:04:41"
         },
         {
           "kind": "audio",
@@ -671,6 +671,22 @@
       "episodes": [
         {
           "kind": "audio",
+          "title": "Megastorm Slams LA, The Next Era of AI Commerce, Jensen Faces Congress | Diet TBPN",
+          "src": "https://media.transistor.fm/0cbae7db/3ce7a787.mp3",
+          "type": "audio/mpeg",
+          "date": "2026-12-01T16:59:05-08:00",
+          "duration": "1938"
+        },
+        {
+          "kind": "audio",
+          "title": "Los Angeles Has Fallen, Agentic Commerce Debate, Meta Muse Charm | Ben Lamm, Brett Thomas, Noah Schochet, E Chi, John Gedmark, Oscar Küntzel, Matt Garman",
+          "src": "https://media.transistor.fm/9bf3428a/f5e06a67.mp3",
+          "type": "audio/mpeg",
+          "date": "2026-12-01T14:21:56-08:00",
+          "duration": "8754"
+        },
+        {
+          "kind": "audio",
           "title": "AI’s Threat to Encryption, Leopold’s New Letter, Black Friday Recap | Diet TBPN",
           "src": "https://media.transistor.fm/10cc7a19/e21f1aa0.mp3",
           "type": "audio/mpeg",
@@ -852,22 +868,6 @@
           "type": "audio/mpeg",
           "date": "2026-11-12T13:18:28-08:00",
           "duration": "1868"
-        },
-        {
-          "kind": "audio",
-          "title": "Jensen’s Scandal Tests Nvidia’s Board, AI Trade Roars Back, The Great Hobby Debate | Diet TBPN",
-          "src": "https://media.transistor.fm/ad6d1b85/ba0dfe73.mp3",
-          "type": "audio/mpeg",
-          "date": "2026-11-11T18:39:55-08:00",
-          "duration": "1915"
-        },
-        {
-          "kind": "audio",
-          "title": "🇺🇸 Veterans Day 🇺🇸, The Great Hobby Debate, AI is BACK! | Dan Goldenberg, Darren Farber, Walter Goodwin",
-          "src": "https://media.transistor.fm/3d925ad8/c17e3ce0.mp3",
-          "type": "audio/mpeg",
-          "date": "2026-11-11T13:35:01-08:00",
-          "duration": "7141"
         }
       ]
     },
@@ -1280,6 +1280,172 @@
           "type": "audio/mpeg",
           "date": "2026-10-22T08:00:00+00:00",
           "duration": "3202"
+        }
+      ]
+    },
+    {
+      "name": "Noahpinion",
+      "feed": "https://noahpinion.substack.com/feed",
+      "episodes": [
+        {
+          "kind": "audio",
+          "title": "Humanity was hitting a wall before AI came",
+          "src": "https://substackcdn.com/image/fetch/$s_!QhuE!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F80251894-d283-4348-8831-a312ce8eb45f_1136x639.jpeg",
+          "type": "image/jpeg",
+          "date": "2026-12-01T02:07:08+00:00",
+          "duration": ""
+        },
+        {
+          "kind": "audio",
+          "title": "Why rabbits?",
+          "src": "https://substackcdn.com/image/fetch/$s_!ihR0!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb1c563e0-e2a3-49c4-bb4e-aa5d3090201a_1536x1536.jpeg",
+          "type": "image/jpeg",
+          "date": "2026-11-30T01:01:33+00:00",
+          "duration": ""
+        },
+        {
+          "kind": "audio",
+          "title": "It’s now or never for permitting reform in Congress",
+          "src": "https://substackcdn.com/image/fetch/$s_!HSH8!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F105e1e7f-a30a-4c03-adc0-abe4508ae903_1049x587.jpeg",
+          "type": "image/jpeg",
+          "date": "2026-11-28T17:17:22+00:00",
+          "duration": ""
+        },
+        {
+          "kind": "audio",
+          "title": "The coming age of sodium-ion batteries",
+          "src": "https://substackcdn.com/image/fetch/$s_!lErP!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa4e09cd6-d078-4c52-a9f9-013dd5ba324d_1170x659.jpeg",
+          "type": "image/jpeg",
+          "date": "2026-11-27T19:42:40+00:00",
+          "duration": ""
+        },
+        {
+          "kind": "audio",
+          "title": "How to make Thanksgiving even better",
+          "src": "https://substackcdn.com/image/fetch/$s_!vmmn!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F14f3ac74-09da-47fe-96aa-506ded1ce24e_1053x702.jpeg",
+          "type": "image/jpeg",
+          "date": "2026-11-25T19:23:28+00:00",
+          "duration": ""
+        },
+        {
+          "kind": "audio",
+          "title": "Why the New Right is failing",
+          "src": "https://substackcdn.com/image/fetch/$s_!rMPJ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa4bda677-cd48-49d1-bbbb-edc394fcc30d_961x596.jpeg",
+          "type": "image/jpeg",
+          "date": "2026-11-24T06:42:26+00:00",
+          "duration": ""
+        },
+        {
+          "kind": "audio",
+          "title": "AI people are very, very, very, very rich",
+          "src": "https://substackcdn.com/image/fetch/$s_!2W5G!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F16b71af9-bdf6-4eb4-bcb2-1bc293ffb154_855x570.jpeg",
+          "type": "image/jpeg",
+          "date": "2026-11-22T06:27:25+00:00",
+          "duration": ""
+        },
+        {
+          "kind": "audio",
+          "title": "Does it really matter if there’s an intelligence explosion?",
+          "src": "https://substackcdn.com/image/fetch/$s_!K2Dk!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F83c7465d-0a2a-4032-b386-8b2c83298ba1_1086x611.jpeg",
+          "type": "image/jpeg",
+          "date": "2026-11-20T10:13:06+00:00",
+          "duration": ""
+        },
+        {
+          "kind": "audio",
+          "title": "Roundup #91: Rocketing into the technofuture",
+          "src": "https://substackcdn.com/image/fetch/$s_!gLlb!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffc7da4d0-68da-4941-b8e2-2ac79e09ddf6_1171x659.jpeg",
+          "type": "image/jpeg",
+          "date": "2026-11-18T09:50:29+00:00",
+          "duration": ""
+        },
+        {
+          "kind": "audio",
+          "title": "Bumbition",
+          "src": "https://substackcdn.com/image/fetch/$s_!J4NB!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2a9253da-dc61-4fdc-bbf0-ac94bce4a414_1050x700.jpeg",
+          "type": "image/jpeg",
+          "date": "2026-11-16T09:52:30+00:00",
+          "duration": ""
+        },
+        {
+          "kind": "audio",
+          "title": "I’m feeling more optimistic about American politics",
+          "src": "https://substackcdn.com/image/fetch/$s_!0o6H!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdc5843a6-59b4-4c76-9897-3fc3a9503220_1020x680.jpeg",
+          "type": "image/jpeg",
+          "date": "2026-11-14T09:00:44+00:00",
+          "duration": ""
+        },
+        {
+          "kind": "audio",
+          "title": "Brad and Noah discuss the reindustrialization of America",
+          "src": "https://api.substack.com/feed/podcast/224390948/bcce9a5ed9100c9b65f55df3704b5022.mp3",
+          "type": "audio/mpeg",
+          "date": "2026-11-13T07:10:54+00:00",
+          "duration": ""
+        },
+        {
+          "kind": "audio",
+          "title": "India is quietly doing great",
+          "src": "https://substackcdn.com/image/fetch/$s_!pQ8H!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1c9f730d-8548-4656-ac33-b06664a1edde_832x624.jpeg",
+          "type": "image/jpeg",
+          "date": "2026-11-11T08:51:56+00:00",
+          "duration": ""
+        },
+        {
+          "kind": "audio",
+          "title": "Noah Smith and Azeem Azhar discuss the AI boom",
+          "src": "https://api.substack.com/feed/podcast/222820415/91300f26f912faf69d1c23457579238f.mp3",
+          "type": "audio/mpeg",
+          "date": "2026-11-09T23:01:29+00:00",
+          "duration": ""
+        },
+        {
+          "kind": "audio",
+          "title": "Noah, Brad DeLong, and Dan Wang discuss the Anthropic IPO",
+          "src": "https://api.substack.com/feed/podcast/223841880/216295e6323521ba10b0709764d11c1a.mp3",
+          "type": "audio/mpeg",
+          "date": "2026-11-09T07:59:29+00:00",
+          "duration": ""
+        },
+        {
+          "kind": "audio",
+          "title": "Why I’m becoming a China bear",
+          "src": "https://substackcdn.com/image/fetch/$s_!qzAX!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1b6fa44b-61d4-43f0-ad50-8c2f95c32bdf_947x711.jpeg",
+          "type": "image/jpeg",
+          "date": "2026-11-07T21:11:43+00:00",
+          "duration": ""
+        },
+        {
+          "kind": "audio",
+          "title": "For the Democrats, now comes the hard part",
+          "src": "https://substackcdn.com/image/fetch/$s_!UZ2O!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Faa87774d-6622-40d3-b443-16d67cb52b1b_990x659.jpeg",
+          "type": "image/jpeg",
+          "date": "2026-11-06T06:46:24+00:00",
+          "duration": ""
+        },
+        {
+          "kind": "audio",
+          "title": "Normal Americans punished MAGA",
+          "src": "https://substackcdn.com/image/fetch/$s_!QV66!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F62ebb013-7443-461a-afba-ea14ef2391b9_1075x717.jpeg",
+          "type": "image/jpeg",
+          "date": "2026-11-04T10:33:58+00:00",
+          "duration": ""
+        },
+        {
+          "kind": "audio",
+          "title": "Anthropic’s moat is Claude",
+          "src": "https://substackcdn.com/image/fetch/$s_!Nln0!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6bdc77a3-c7e3-45e1-a044-c1158f08968f_1170x659.jpeg",
+          "type": "image/jpeg",
+          "date": "2026-11-02T11:03:51+00:00",
+          "duration": ""
+        },
+        {
+          "kind": "audio",
+          "title": "Farewell, my Captain",
+          "src": "https://substackcdn.com/image/fetch/$s_!HEZg!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa176bc60-4616-46a6-b5f9-4b704291c825_1000x750.jpeg",
+          "type": "image/jpeg",
+          "date": "2026-10-31T01:39:39+00:00",
+          "duration": ""
         }
       ]
     }
