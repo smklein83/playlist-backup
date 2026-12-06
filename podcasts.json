@@ -1,10 +1,18 @@
 {
-  "updated": 1796535838,
+  "updated": 1796569953,
   "shows": [
     {
       "name": "The AI Daily Brief",
       "feed": "https://anchor.fm/s/f7cac464/podcast/rss",
       "episodes": [
+        {
+          "kind": "audio",
+          "title": "15 Ways to Do More With AI Right Now",
+          "src": "https://anchor.fm/s/f7cac464/podcast/play/130786618/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-6%2F438557751-44100-2-b977877432cd28.mp3",
+          "type": "audio/mpeg",
+          "date": "2026-12-06T14:23:06+00:00",
+          "duration": "00:25:08"
+        },
         {
           "kind": "audio",
           "title": "What the NSA’s Warning About AI and Encryption Actually Means",
@@ -196,14 +204,6 @@
           "type": "audio/mpeg",
           "date": "2026-11-08T12:05:09+00:00",
           "duration": "00:30:58"
-        },
-        {
-          "kind": "audio",
-          "title": "Companies Are Spending 5x More on AI Now",
-          "src": "https://anchor.fm/s/f7cac464/podcast/play/128940058/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-6%2F436080818-44100-2-1aad56ffe7cd3.mp3",
-          "type": "audio/mpeg",
-          "date": "2026-11-07T00:24:27+00:00",
-          "duration": "00:30:50"
         }
       ]
     },
