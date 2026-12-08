@@ -1,5 +1,5 @@
 {
-  "updated": 1796692427,
+  "updated": 1796751469,
   "shows": [
     {
       "name": "The AI Daily Brief",
@@ -671,6 +671,14 @@
       "episodes": [
         {
           "kind": "audio",
+          "title": "SpaceX–Tesla Merger Talks End, Blue Origin Raises $10B+ at $140B, Meta’s New App: IRL | Diet TBPN",
+          "src": "https://media.transistor.fm/383e4afc/4381df68.mp3",
+          "type": "audio/mpeg",
+          "date": "2026-12-07T17:58:31-08:00",
+          "duration": "1830"
+        },
+        {
+          "kind": "audio",
           "title": "SpaceXSITesla on Hold, Blue Origin Raise, Letterboxd to NYT | Molly Cantillon, Sir Peter Beck, Ari Morcos, David Tuttle, Alex Mashrabov",
           "src": "https://media.transistor.fm/5519bdc9/e0dbfc8d.mp3",
           "type": "audio/mpeg",
@@ -860,14 +868,6 @@
           "type": "audio/mpeg",
           "date": "2026-11-17T09:42:18-08:00",
           "duration": "1807"
-        },
-        {
-          "kind": "audio",
-          "title": "Will Jensen Return? FAA Meltdown, Amazon Casts Pattinson as Bond | Diet TBPN",
-          "src": "https://media.transistor.fm/26d01554/58b56321.mp3",
-          "type": "audio/mpeg",
-          "date": "2026-11-16T16:51:36-08:00",
-          "duration": "2127"
         }
       ]
     },
