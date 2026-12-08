@@ -1,10 +1,18 @@
 {
-  "updated": 1796623531,
+  "updated": 1796692427,
   "shows": [
     {
       "name": "The AI Daily Brief",
       "feed": "https://anchor.fm/s/f7cac464/podcast/rss",
       "episodes": [
+        {
+          "kind": "audio",
+          "title": "AI Reignites the Fight Over Who Controls Encryption",
+          "src": "https://anchor.fm/s/f7cac464/podcast/play/130880848/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2F438689170-44100-2-3490ba72b58778.mp3",
+          "type": "audio/mpeg",
+          "date": "2026-12-07T19:33:51+00:00",
+          "duration": "00:28:32"
+        },
         {
           "kind": "audio",
           "title": "15 Ways to Do More With AI Right Now",
@@ -196,14 +204,6 @@
           "type": "audio/mpeg",
           "date": "2026-11-09T19:34:01+00:00",
           "duration": "00:26:41"
-        },
-        {
-          "kind": "audio",
-          "title": "Agentic Video Is Real and Here’s What You Should Try",
-          "src": "https://anchor.fm/s/f7cac464/podcast/play/129045509/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-8%2F436212145-44100-2-565cf3ede86b88.mp3",
-          "type": "audio/mpeg",
-          "date": "2026-11-08T12:05:09+00:00",
-          "duration": "00:30:58"
         }
       ]
     },
@@ -671,6 +671,14 @@
       "episodes": [
         {
           "kind": "audio",
+          "title": "SpaceXSITesla on Hold, Blue Origin Raise, Letterboxd to NYT | Molly Cantillon, Sir Peter Beck, Ari Morcos, David Tuttle, Alex Mashrabov",
+          "src": "https://media.transistor.fm/5519bdc9/e0dbfc8d.mp3",
+          "type": "audio/mpeg",
+          "date": "2026-12-07T13:35:34-08:00",
+          "duration": "7993"
+        },
+        {
+          "kind": "audio",
           "title": "US Sheds 6K Jobs, OpenAI Ads Hit $3B Run Rate, McLaren Sues Gordon Murray Automotive | Diet TBPN",
           "src": "https://media.transistor.fm/984e6be6/008d256b.mp3",
           "type": "audio/mpeg",
@@ -860,14 +868,6 @@
           "type": "audio/mpeg",
           "date": "2026-11-16T16:51:36-08:00",
           "duration": "2127"
-        },
-        {
-          "kind": "audio",
-          "title": "Ground Stop, NVIDIA's Uncertain Future, Robert Pattinson is James Bond",
-          "src": "https://media.transistor.fm/f927ce1a/86840e35.mp3",
-          "type": "audio/mpeg",
-          "date": "2026-11-16T10:49:01-08:00",
-          "duration": "4530"
         }
       ]
     },
@@ -1083,6 +1083,14 @@
       "episodes": [
         {
           "kind": "audio",
+          "title": "Why Everyone Is Sounding the Alarm About Post-Quantum Cryptography",
+          "src": "https://podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/UVBrz8bN8aM2Xe47PEPu/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/8a94442e-5a74-4fa2-8b8d-ae27003a8d6b/286e821c-2407-41ff-888c-b51900416d42/audio.mp3?utm_source=Podcast&in_playlist=982f5071-765c-403d-969d-ae27003a8d83",
+          "type": "audio/mpeg",
+          "date": "2026-12-07T09:00:00+00:00",
+          "duration": "2978"
+        },
+        {
+          "kind": "audio",
           "title": "Bing Gordon on the Gamification of Everything",
           "src": "https://podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/UVBrz8bN8aM2Xe47PEPu/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/8a94442e-5a74-4fa2-8b8d-ae27003a8d6b/fab5200e-5b47-4f34-913a-b51500f073b7/audio.mp3?utm_source=Podcast&in_playlist=982f5071-765c-403d-969d-ae27003a8d83",
           "type": "audio/mpeg",
@@ -1272,14 +1280,6 @@
           "type": "audio/mpeg",
           "date": "2026-10-26T08:00:00+00:00",
           "duration": "3029"
-        },
-        {
-          "kind": "audio",
-          "title": "How a Chicago Restaurant Has Stayed Open For Nearly Three Decades",
-          "src": "https://podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/UVBrz8bN8aM2Xe47PEPu/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/8a94442e-5a74-4fa2-8b8d-ae27003a8d6b/0e910a81-d26f-4e7f-852a-b4ec0142c272/audio.mp3?utm_source=Podcast&in_playlist=982f5071-765c-403d-969d-ae27003a8d83",
-          "type": "audio/mpeg",
-          "date": "2026-10-24T08:00:00+00:00",
-          "duration": "2925"
         }
       ]
     }
