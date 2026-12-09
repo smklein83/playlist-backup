@@ -1,10 +1,18 @@
 {
-  "updated": 1796751469,
+  "updated": 1796785886,
   "shows": [
     {
       "name": "The AI Daily Brief",
       "feed": "https://anchor.fm/s/f7cac464/podcast/rss",
       "episodes": [
+        {
+          "kind": "audio",
+          "title": "Apparently Anthropic Just Solved Math",
+          "src": "https://anchor.fm/s/f7cac464/podcast/play/130972178/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-8%2F438815456-44100-2-1a00cfe560b1b.mp3",
+          "type": "audio/mpeg",
+          "date": "2026-12-08T22:28:22+00:00",
+          "duration": "00:26:20"
+        },
         {
           "kind": "audio",
           "title": "AI Reignites the Fight Over Who Controls Encryption",
@@ -196,14 +204,6 @@
           "type": "audio/mpeg",
           "date": "2026-11-10T21:38:24+00:00",
           "duration": "00:30:08"
-        },
-        {
-          "kind": "audio",
-          "title": "Nvidia CEO Admits Affair With Suspected Chinese Spy",
-          "src": "https://anchor.fm/s/f7cac464/podcast/play/129142850/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-9%2F436336137-44100-2-f1c89ec6f8a918.mp3",
-          "type": "audio/mpeg",
-          "date": "2026-11-09T19:34:01+00:00",
-          "duration": "00:26:41"
         }
       ]
     },
@@ -671,6 +671,22 @@
       "episodes": [
         {
           "kind": "audio",
+          "title": "Frontier Labs Lock Down Encryption Research, Clav & Lil Pump on BTC, CA Eyes AI Audits | Diet TBPN",
+          "src": "https://media.transistor.fm/97d012d3/67edf19c.mp3",
+          "type": "audio/mpeg",
+          "date": "2026-12-08T18:23:00-08:00",
+          "duration": "1890"
+        },
+        {
+          "kind": "audio",
+          "title": "Encryption Research Pause, California AI Safety Audit Force, TBPN in GQ | Martín Escobari, Allie Kline, Dev Ittycheria, TK Kong, Mokhtar Bacha",
+          "src": "https://media.transistor.fm/6a41d28c/290679a9.mp3",
+          "type": "audio/mpeg",
+          "date": "2026-12-08T13:49:28-08:00",
+          "duration": "7456"
+        },
+        {
+          "kind": "audio",
           "title": "SpaceX–Tesla Merger Talks End, Blue Origin Raises $10B+ at $140B, Meta’s New App: IRL | Diet TBPN",
           "src": "https://media.transistor.fm/383e4afc/4381df68.mp3",
           "type": "audio/mpeg",
@@ -852,22 +868,6 @@
           "type": "audio/mpeg",
           "date": "2026-11-18T09:48:33-08:00",
           "duration": "1333"
-        },
-        {
-          "kind": "audio",
-          "title": "🔴 LIVE From TomorrowX | David Solomon, Brian Armstrong, Ron Biscardi, Gavin Baker, Alex Davis, Guy Oseary, Andrew Feldman, Keller Cliffton, Chantel Jeffries, Cornelius Schmitt, Chase Lochmiller",
-          "src": "https://media.transistor.fm/352043a1/aa4aefc1.mp3",
-          "type": "audio/mpeg",
-          "date": "2026-11-17T11:12:43-08:00",
-          "duration": "10244"
-        },
-        {
-          "kind": "audio",
-          "title": "Goldman Sachs CEO Reacts to Jensen Huang's Potential Return to NVIDIA",
-          "src": "https://media.transistor.fm/9ad0e6dc/c9631494.mp3",
-          "type": "audio/mpeg",
-          "date": "2026-11-17T09:42:18-08:00",
-          "duration": "1807"
         }
       ]
     },
