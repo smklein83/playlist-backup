@@ -1,10 +1,18 @@
 {
-  "updated": 1796907246,
+  "updated": 1796979104,
   "shows": [
     {
       "name": "The AI Daily Brief",
       "feed": "https://anchor.fm/s/f7cac464/podcast/rss",
       "episodes": [
+        {
+          "kind": "audio",
+          "title": "I Made 47 Predictions About AI. Here’s How I Did",
+          "src": "https://anchor.fm/s/f7cac464/podcast/play/131115692/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-10%2F439018098-44100-2-2f94bc176e547.mp3",
+          "type": "audio/mpeg",
+          "date": "2026-12-10T21:33:50+00:00",
+          "duration": "00:35:14"
+        },
         {
           "kind": "audio",
           "title": "The Quiet Nationalization of AI",
@@ -196,14 +204,6 @@
           "type": "audio/mpeg",
           "date": "2026-11-12T18:44:45+00:00",
           "duration": "00:29:42"
-        },
-        {
-          "kind": "audio",
-          "title": "Wall Street Has No Idea What Anthropic Is Worth",
-          "src": "https://anchor.fm/s/f7cac464/podcast/play/129282723/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-11%2F436521951-44100-2-914a4d06e596e.mp3",
-          "type": "audio/mpeg",
-          "date": "2026-11-11T21:16:03+00:00",
-          "duration": "00:24:45"
         }
       ]
     },
@@ -671,6 +671,22 @@
       "episodes": [
         {
           "kind": "audio",
+          "title": "Dow Plunges Nearly 1,600 Points, Elon’s Path to a $1T Payday, Skydance’s Deal Spree | Diet TBPN",
+          "src": "https://media.transistor.fm/f339ecac/01b0e297.mp3",
+          "type": "audio/mpeg",
+          "date": "2026-12-10T16:23:36-08:00",
+          "duration": "1356"
+        },
+        {
+          "kind": "audio",
+          "title": "Market Nukes (Again), Jensen's BACK (in Congress), The $55 Lobster Salad Controversy | Matt Friend, Gabe Stengel, Caitlin Donovan, Sassine Ghazi, Will Bryk, Bobby Goodlatte, Eddie Chang",
+          "src": "https://media.transistor.fm/ff41fd3f/5458d40a.mp3",
+          "type": "audio/mpeg",
+          "date": "2026-12-10T13:27:15-08:00",
+          "duration": "7677"
+        },
+        {
+          "kind": "audio",
           "title": "Cloudflare Denies Breach Rumors, Perfect Raises $70M, The Rise of AI-Generated Media | Diet TBPN",
           "src": "https://media.transistor.fm/4973fa38/988d547e.mp3",
           "type": "audio/mpeg",
@@ -852,22 +868,6 @@
           "type": "audio/mpeg",
           "date": "2026-11-20T13:38:22-08:00",
           "duration": "7107"
-        },
-        {
-          "kind": "audio",
-          "title": "Anthropic IPO, GTA 6 Launch, Strauss Zelnick Joins | Hemant Taneja",
-          "src": "https://media.transistor.fm/94091b47/13d1d712.mp3",
-          "type": "audio/mpeg",
-          "date": "2026-11-19T12:59:30-08:00",
-          "duration": "5847"
-        },
-        {
-          "kind": "audio",
-          "title": "The CEO Behind GTA VI on Building the Biggest Game in History",
-          "src": "https://media.transistor.fm/d52eb85c/fb301a89.mp3",
-          "type": "audio/mpeg",
-          "date": "2026-11-19T12:34:18-08:00",
-          "duration": "3193"
         }
       ]
     },
@@ -1107,11 +1107,11 @@
         },
         {
           "kind": "audio",
-          "title": "Bing Gordon on the Gamification of Everything",
+          "title": "Bing Gordon on the Gamification of Everything (Correct)",
           "src": "https://podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/UVBrz8bN8aM2Xe47PEPu/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/8a94442e-5a74-4fa2-8b8d-ae27003a8d6b/fab5200e-5b47-4f34-913a-b51500f073b7/audio.mp3?utm_source=Podcast&in_playlist=982f5071-765c-403d-969d-ae27003a8d83",
           "type": "audio/mpeg",
           "date": "2026-12-04T09:00:00+00:00",
-          "duration": "3098"
+          "duration": "3096"
         },
         {
           "kind": "audio",
