@@ -1,10 +1,18 @@
 {
-  "updated": 1797161742,
+  "updated": 1797217922,
   "shows": [
     {
       "name": "The AI Daily Brief",
       "feed": "https://anchor.fm/s/f7cac464/podcast/rss",
       "episodes": [
+        {
+          "kind": "audio",
+          "title": "The AI Gap Is Becoming a Chasm",
+          "src": "https://anchor.fm/s/f7cac464/podcast/play/131295421/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-13%2F439261921-44100-2-bd07d41c652a58.mp3",
+          "type": "audio/mpeg",
+          "date": "2026-12-13T13:13:35+00:00",
+          "duration": "00:26:08"
+        },
         {
           "kind": "audio",
           "title": "An AI Pause Is Becoming a Real Possibility",
@@ -196,14 +204,6 @@
           "type": "audio/mpeg",
           "date": "2026-11-15T12:20:55+00:00",
           "duration": "00:22:35"
-        },
-        {
-          "kind": "audio",
-          "title": "Washington Is Taking Control of AI",
-          "src": "https://anchor.fm/s/f7cac464/podcast/play/129398427/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436676989-44100-2-009d4f3260eb38.mp3",
-          "type": "audio/mpeg",
-          "date": "2026-11-13T19:59:53+00:00",
-          "duration": "00:26:32"
         }
       ]
     },
