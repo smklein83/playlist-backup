@@ -1,10 +1,18 @@
 {
-  "updated": 1797217922,
+  "updated": 1797294439,
   "shows": [
     {
       "name": "The AI Daily Brief",
       "feed": "https://anchor.fm/s/f7cac464/podcast/rss",
       "episodes": [
+        {
+          "kind": "audio",
+          "title": "How GPT-6.3 Astra Changes What You Can Build With AI",
+          "src": "https://anchor.fm/s/f7cac464/podcast/play/131390921/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-14%2F439394054-44100-2-02a5f230fea0f8.mp3",
+          "type": "audio/mpeg",
+          "date": "2026-12-14T19:37:11+00:00",
+          "duration": "00:28:35"
+        },
         {
           "kind": "audio",
           "title": "The AI Gap Is Becoming a Chasm",
@@ -196,14 +204,6 @@
           "type": "audio/mpeg",
           "date": "2026-11-16T19:21:28+00:00",
           "duration": "00:28:28"
-        },
-        {
-          "kind": "audio",
-          "title": "7 Things AI-Native Companies Do Differently",
-          "src": "https://anchor.fm/s/f7cac464/podcast/play/129479639/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-15%2F436782466-44100-2-e72c06f595e3d.mp3",
-          "type": "audio/mpeg",
-          "date": "2026-11-15T12:20:55+00:00",
-          "duration": "00:22:35"
         }
       ]
     },
@@ -671,6 +671,14 @@
       "episodes": [
         {
           "kind": "audio",
+          "title": "Astra Games, Skydive, Blackwells in China | Alex Atallah, Clara Sieg, Byron Boots",
+          "src": "https://media.transistor.fm/3656e9a1/10228b8f.mp3",
+          "type": "audio/mpeg",
+          "date": "2026-12-14T13:37:43-08:00",
+          "duration": "6633"
+        },
+        {
+          "kind": "audio",
           "title": "Astra 6.3 Launch, Instinct vs Meta, Jared Sleeper's 2027 Outlook | Soren Monroe-Anderson & Jeff Miller, Jed Rosenzweig, Jared Sleeper, David Tearse, Michael Martocci",
           "src": "https://media.transistor.fm/f3a21916/0377f5f4.mp3",
           "type": "audio/mpeg",
@@ -860,14 +868,6 @@
           "type": "audio/mpeg",
           "date": "2026-11-23T13:58:08-08:00",
           "duration": "7620"
-        },
-        {
-          "kind": "audio",
-          "title": "Jensen Huang Returns As NVIDIA CEO | Diet TBPN",
-          "src": "https://media.transistor.fm/90952213/4e62036b.mp3",
-          "type": "audio/mpeg",
-          "date": "2026-11-23T13:11:56-08:00",
-          "duration": "1914"
         }
       ]
     },
@@ -1083,6 +1083,14 @@
       "episodes": [
         {
           "kind": "audio",
+          "title": "Lina Khan on the Right Way to Regulate AI",
+          "src": "https://podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/UVBrz8bN8aM2Xe47PEPu/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/8a94442e-5a74-4fa2-8b8d-ae27003a8d6b/27b6cda6-59be-434d-a67a-b51d014ebb2d/audio.mp3?utm_source=Podcast&in_playlist=982f5071-765c-403d-969d-ae27003a8d83",
+          "type": "audio/mpeg",
+          "date": "2026-12-14T09:00:00+00:00",
+          "duration": "1547"
+        },
+        {
+          "kind": "audio",
           "title": "How Expropriation Is Creating a New Age of State Capitalism",
           "src": "https://podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/UVBrz8bN8aM2Xe47PEPu/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/8a94442e-5a74-4fa2-8b8d-ae27003a8d6b/54c43503-a590-4601-af6f-b51c0156f731/audio.mp3?utm_source=Podcast&in_playlist=982f5071-765c-403d-969d-ae27003a8d83",
           "type": "audio/mpeg",
@@ -1272,14 +1280,6 @@
           "type": "audio/mpeg",
           "date": "2026-11-03T09:00:00+00:00",
           "duration": "2579"
-        },
-        {
-          "kind": "audio",
-          "title": "The $300 Billion Structured Notes Market Is Booming",
-          "src": "https://podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/UVBrz8bN8aM2Xe47PEPu/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/8a94442e-5a74-4fa2-8b8d-ae27003a8d6b/c83156f0-326c-44af-9f49-b4f300fbe7d5/audio.mp3?utm_source=Podcast&in_playlist=982f5071-765c-403d-969d-ae27003a8d83",
-          "type": "audio/mpeg",
-          "date": "2026-11-02T09:00:00+00:00",
-          "duration": "3106"
         }
       ]
     }
