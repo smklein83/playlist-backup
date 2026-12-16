@@ -1,10 +1,18 @@
 {
-  "updated": 1797439231,
+  "updated": 1797464677,
   "shows": [
     {
       "name": "The AI Daily Brief",
       "feed": "https://anchor.fm/s/f7cac464/podcast/rss",
       "episodes": [
+        {
+          "kind": "audio",
+          "title": "The Two Great Fears Driving the AI Debate",
+          "src": "https://anchor.fm/s/f7cac464/podcast/play/131560472/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-16%2F439630602-44100-2-bad874ca9dea3.mp3",
+          "type": "audio/mpeg",
+          "date": "2026-12-16T22:07:57+00:00",
+          "duration": "00:29:41"
+        },
         {
           "kind": "audio",
           "title": "The Next Big Shift in How We Use AI",
@@ -196,14 +204,6 @@
           "type": "audio/mpeg",
           "date": "2026-11-18T21:29:03+00:00",
           "duration": "00:25:01"
-        },
-        {
-          "kind": "audio",
-          "title": "How Business AI Use is Changing",
-          "src": "https://anchor.fm/s/f7cac464/podcast/play/129647280/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-17%2F437003892-44100-2-fac7f105dc9d.mp3",
-          "type": "audio/mpeg",
-          "date": "2026-11-17T22:09:59+00:00",
-          "duration": "00:24:21"
         }
       ]
     },
@@ -211,6 +211,14 @@
       "name": "All-In",
       "feed": "https://rss.libsyn.com/shows/254861/destinations/1928300.xml",
       "episodes": [
+        {
+          "kind": "audio",
+          "title": "Andy Jassy: Amazon's AI Buildout, $1T AWS, Open Source, NYC vs Amazon & the Data Center Fight",
+          "src": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/allinchamathjason/AUDIO_100_Andy_Jassy_INT.mp3?dest-id=1928300",
+          "type": "audio/mpeg",
+          "date": "2026-12-16T17:00:00+00:00",
+          "duration": "01:06:31"
+        },
         {
           "kind": "audio",
           "title": "Anthropic Captures Washington, Regulatory Panic, Open Source Targeted, Fed Hikes, Recession Risk",
@@ -402,14 +410,6 @@
           "type": "audio/mpeg",
           "date": "2026-09-22T09:00:00+00:00",
           "duration": "17:40"
-        },
-        {
-          "kind": "audio",
-          "title": "Naveen Rao: 4D Computing, AI's Energy Wall & Beating Biology",
-          "src": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/allinchamathjason/Naveen_Rao_AIS26_AUDIO_v100.mp3?dest-id=1928300",
-          "type": "audio/mpeg",
-          "date": "2026-09-21T21:03:00+00:00",
-          "duration": "22:35"
         }
       ]
     },
