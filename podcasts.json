@@ -1,10 +1,18 @@
 {
-  "updated": 1797294439,
+  "updated": 1797385974,
   "shows": [
     {
       "name": "The AI Daily Brief",
       "feed": "https://anchor.fm/s/f7cac464/podcast/rss",
       "episodes": [
+        {
+          "kind": "audio",
+          "title": "The Next Big Shift in How We Use AI",
+          "src": "https://anchor.fm/s/f7cac464/podcast/play/131476004/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-15%2F439513550-44100-2-94d3df506226e.mp3",
+          "type": "audio/mpeg",
+          "date": "2026-12-15T21:16:31+00:00",
+          "duration": "00:27:58"
+        },
         {
           "kind": "audio",
           "title": "How GPT-6.3 Astra Changes What You Can Build With AI",
@@ -196,14 +204,6 @@
           "type": "audio/mpeg",
           "date": "2026-11-17T22:09:59+00:00",
           "duration": "00:24:21"
-        },
-        {
-          "kind": "audio",
-          "title": "5 Questions That Could Reshape AI",
-          "src": "https://anchor.fm/s/f7cac464/podcast/play/129567717/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-17%2F436988991-44100-2-949caea549d48.mp3",
-          "type": "audio/mpeg",
-          "date": "2026-11-16T19:21:28+00:00",
-          "duration": "00:28:28"
         }
       ]
     },
@@ -671,6 +671,30 @@
       "episodes": [
         {
           "kind": "audio",
+          "title": "Trump Hosts Tech Titans at Mar-a-Lago, Skydive Reactions, Warren Buffett’s Will | Diet TBPN",
+          "src": "https://media.transistor.fm/e7109eef/09c448f1.mp3",
+          "type": "audio/mpeg",
+          "date": "2026-12-15T15:45:54-08:00",
+          "duration": "2048"
+        },
+        {
+          "kind": "audio",
+          "title": "Skydiving into Mar-a-Lago, Warren Buffett's Will, Stolen Cows | Blake Scholl, Ronnie Chatterji, Dan Lahav, Kris Beevers, Tuhin Srivastava, Eric Ho, Philip Zhu",
+          "src": "https://media.transistor.fm/934f5b5f/70a588cd.mp3",
+          "type": "audio/mpeg",
+          "date": "2026-12-15T14:32:55-08:00",
+          "duration": "8359"
+        },
+        {
+          "kind": "audio",
+          "title": "OpenAI Launches Skydive, GPT-6.3 Astra Reactions, Blackwells in China | Diet TBPN",
+          "src": "https://media.transistor.fm/ca82bf15/223bcc24.mp3",
+          "type": "audio/mpeg",
+          "date": "2026-12-14T17:46:25-08:00",
+          "duration": "2006"
+        },
+        {
+          "kind": "audio",
           "title": "Astra Games, Skydive, Blackwells in China | Alex Atallah, Clara Sieg, Byron Boots",
           "src": "https://media.transistor.fm/3656e9a1/10228b8f.mp3",
           "type": "audio/mpeg",
@@ -844,30 +868,6 @@
           "type": "audio/mpeg",
           "date": "2026-11-27T13:22:21-08:00",
           "duration": "6750"
-        },
-        {
-          "kind": "audio",
-          "title": "Stripe Eyes $200B Valuation, The Boomer Bubble, Microsoft Declares Code Red | Diet TBPN",
-          "src": "https://media.transistor.fm/5bbe6ac9/60b959ed.mp3",
-          "type": "audio/mpeg",
-          "date": "2026-11-24T16:32:07-08:00",
-          "duration": "1966"
-        },
-        {
-          "kind": "audio",
-          "title": "The Boomer Put, Stripe @ $200B, Microsoft Code Red | John Tesh, Jason Buechel, Brian Halligan, Owen Rapaport & John Harris",
-          "src": "https://media.transistor.fm/a149a9dd/dc59e342.mp3",
-          "type": "audio/mpeg",
-          "date": "2026-11-24T13:49:22-08:00",
-          "duration": "7386"
-        },
-        {
-          "kind": "audio",
-          "title": "Huang Returns, Ferrari 296 CS Stuns, GTA 6 Breaks Sales Records | Julia Black, Bill Gross, Jay Jandrain, Lincoln Murr, Thijs Simonian, Elliott Potter",
-          "src": "https://media.transistor.fm/ca7b9f75/0751ff75.mp3",
-          "type": "audio/mpeg",
-          "date": "2026-11-23T13:58:08-08:00",
-          "duration": "7620"
         }
       ]
     },
