@@ -1,5 +1,5 @@
 {
-  "updated": 1797385974,
+  "updated": 1797439231,
   "shows": [
     {
       "name": "The AI Daily Brief",
@@ -419,6 +419,14 @@
       "episodes": [
         {
           "kind": "audio",
+          "title": "Netanyahu Lost. Who Won?",
+          "src": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/tracking.swap.fm/track/4jdbJYYRKqK96EGqOzQb/nyt.simplecastaudio.com/3026b665-46df-4d18-98e9-d1ce16bbb1df/episodes/ad77671a-2ecc-443a-b90f-33a47530c0db/audio/128/default.mp3?aid=rss_feed&awCollectionId=3026b665-46df-4d18-98e9-d1ce16bbb1df&awEpisodeId=ad77671a-2ecc-443a-b90f-33a47530c0db&feed=kEKXbjuJ",
+          "type": "audio/mpeg",
+          "date": "2026-12-16T10:00:00+00:00",
+          "duration": "01:18:00"
+        },
+        {
+          "kind": "audio",
           "title": "Barack Obama’s Advice to the Incoming Democrats",
           "src": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/tracking.swap.fm/track/4jdbJYYRKqK96EGqOzQb/nyt.simplecastaudio.com/3026b665-46df-4d18-98e9-d1ce16bbb1df/episodes/4ce29bcc-8cba-45e3-9d28-3149bbcf9de0/audio/128/default.mp3?aid=rss_feed&awCollectionId=3026b665-46df-4d18-98e9-d1ce16bbb1df&awEpisodeId=4ce29bcc-8cba-45e3-9d28-3149bbcf9de0&feed=kEKXbjuJ",
           "type": "audio/mpeg",
@@ -432,14 +440,6 @@
           "type": "audio/mpeg",
           "date": "2026-12-04T10:00:00+00:00",
           "duration": "01:08:10"
-        },
-        {
-          "kind": "audio",
-          "title": "My Favorite Novel About A.I. Isn’t Really About A.I.",
-          "src": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/tracking.swap.fm/track/4jdbJYYRKqK96EGqOzQb/nyt.simplecastaudio.com/3026b665-46df-4d18-98e9-d1ce16bbb1df/episodes/12dc2262-a68d-4f82-a0bd-9c9a8da1db9f/audio/128/default.mp3?aid=rss_feed&awCollectionId=3026b665-46df-4d18-98e9-d1ce16bbb1df&awEpisodeId=12dc2262-a68d-4f82-a0bd-9c9a8da1db9f&feed=kEKXbjuJ",
-          "type": "audio/mpeg",
-          "date": "2026-12-01T10:00:00+00:00",
-          "duration": "01:06:30"
         },
         {
           "kind": "audio",
