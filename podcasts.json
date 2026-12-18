@@ -1,10 +1,18 @@
 {
-  "updated": 1797614985,
+  "updated": 1797629647,
   "shows": [
     {
       "name": "The AI Daily Brief",
       "feed": "https://anchor.fm/s/f7cac464/podcast/rss",
       "episodes": [
+        {
+          "kind": "audio",
+          "title": "AI Is Moving Faster Than Science Can Keep Up",
+          "src": "https://anchor.fm/s/f7cac464/podcast/play/131711281/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-18%2F439838818-44100-2-2f5aadc7677178.mp3",
+          "type": "audio/mpeg",
+          "date": "2026-12-18T20:45:11+00:00",
+          "duration": "00:30:22"
+        },
         {
           "kind": "audio",
           "title": "Why AI Job Anxiety Is So High When Unemployment Is So Low",
@@ -196,14 +204,6 @@
           "type": "audio/mpeg",
           "date": "2026-11-20T18:30:51+00:00",
           "duration": "00:26:44"
-        },
-        {
-          "kind": "audio",
-          "title": "The 10 Biggest Days in AI History",
-          "src": "https://anchor.fm/s/f7cac464/podcast/play/129774094/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-19%2F437176160-44100-2-e745ddb3c93a1.mp3",
-          "type": "audio/mpeg",
-          "date": "2026-11-19T21:39:48+00:00",
-          "duration": "00:26:34"
         }
       ]
     },
