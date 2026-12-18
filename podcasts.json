@@ -1,5 +1,5 @@
 {
-  "updated": 1797543964,
+  "updated": 1797565965,
   "shows": [
     {
       "name": "The AI Daily Brief",
@@ -671,6 +671,22 @@
       "episodes": [
         {
           "kind": "audio",
+          "title": "Crazy Ways People Are Using GPT-6.3, Sergey Brin’s Return, Moderna’s Cancer Vaccine | Diet TBPN",
+          "src": "https://media.transistor.fm/c2610d99/9a1b8a5a.mp3",
+          "type": "audio/mpeg",
+          "date": "2026-12-17T15:56:04-08:00",
+          "duration": "1928"
+        },
+        {
+          "kind": "audio",
+          "title": "GPT 6.3 Magic Tricks, 2026 Self-Driving War, Moderna Ripping | Peter Dolan, Lee Jacobs, John Stankey & Adam Silver, Eric Berger, Jacob Sansbury",
+          "src": "https://media.transistor.fm/5727bf04/5cee8386.mp3",
+          "type": "audio/mpeg",
+          "date": "2026-12-17T14:10:11-08:00",
+          "duration": "9202"
+        },
+        {
+          "kind": "audio",
           "title": "Trump Hosts Tech Titans at Mar-a-Lago, Skydive Reactions, Warren Buffett’s Will | Diet TBPN",
           "src": "https://media.transistor.fm/e7109eef/09c448f1.mp3",
           "type": "audio/mpeg",
@@ -852,22 +868,6 @@
           "type": "audio/mpeg",
           "date": "2026-11-30T16:12:11-08:00",
           "duration": "2066"
-        },
-        {
-          "kind": "audio",
-          "title": "Cybersecurity Monday, Black Friday Recap, Leopold's Superintelligence Thesis | Jeetu Patel, George Kurtz, Alex Stamos, Evan Reiser, Joe Lin",
-          "src": "https://media.transistor.fm/bdf97263/4fc2336d.mp3",
-          "type": "audio/mpeg",
-          "date": "2026-11-30T13:02:43-08:00",
-          "duration": "8614"
-        },
-        {
-          "kind": "audio",
-          "title": "🛍️ Shopify Black Friday Gigastream with Harley Finkelstein | Stéphane de La Faverie, Sara Foster, Chet Kittleson, Max Siegelman, Brian Keller, Sean Frank",
-          "src": "https://media.transistor.fm/ff0fd7b7/36bd2d7e.mp3",
-          "type": "audio/mpeg",
-          "date": "2026-11-27T13:22:21-08:00",
-          "duration": "6750"
         }
       ]
     },
