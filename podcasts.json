@@ -1,5 +1,5 @@
 {
-  "updated": 1797946058,
+  "updated": 1797979407,
   "shows": [
     {
       "name": "The AI Daily Brief",
@@ -877,6 +877,14 @@
       "episodes": [
         {
           "kind": "audio",
+          "title": "Sergey Levine – Will we unlock general-purpose robotics in 2027?",
+          "src": "https://api.substack.com/feed/podcast/230458923/0ecfe437405b853df27db74ebbda5dbe.mp3",
+          "type": "audio/mpeg",
+          "date": "2026-12-22T17:17:06+00:00",
+          "duration": "4246"
+        },
+        {
+          "kind": "audio",
           "title": "Anthropic & OpenAI should release their secret internal models",
           "src": "https://api.substack.com/feed/podcast/227563037/a15bd71eb890f0948f07c812a593a50e.mp3",
           "type": "audio/mpeg",
@@ -1066,14 +1074,6 @@
           "type": "audio/mpeg",
           "date": "2026-05-22T15:38:34+00:00",
           "duration": "4830"
-        },
-        {
-          "kind": "audio",
-          "title": "Eric Jang – Building AlphaGo from scratch",
-          "src": "https://api.substack.com/feed/podcast/197852876/5642f97b323e24b00efd0d89ace15d58.mp3",
-          "type": "audio/mpeg",
-          "date": "2026-05-15T16:04:58+00:00",
-          "duration": "9449"
         }
       ]
     },
