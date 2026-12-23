@@ -1,10 +1,18 @@
 {
-  "updated": 1798031047,
+  "updated": 1798065187,
   "shows": [
     {
       "name": "The AI Daily Brief",
       "feed": "https://anchor.fm/s/f7cac464/podcast/rss",
       "episodes": [
+        {
+          "kind": "audio",
+          "title": "The Coming Two-Tier AI Economy",
+          "src": "https://anchor.fm/s/f7cac464/podcast/play/132098312/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-23%2F440365587-44100-2-d6dfa7c677b988.mp3",
+          "type": "audio/mpeg",
+          "date": "2026-12-23T22:27:55+00:00",
+          "duration": "00:32:33"
+        },
         {
           "kind": "audio",
           "title": "Claude Opus 5.6: Everything You Need to Know",
@@ -196,14 +204,6 @@
           "type": "audio/mpeg",
           "date": "2026-11-25T21:41:57+00:00",
           "duration": "00:27:58"
-        },
-        {
-          "kind": "audio",
-          "title": "AI Just Made History in the Middle of a Meltdown",
-          "src": "https://anchor.fm/s/f7cac464/podcast/play/130043247/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-24%2F437541143-44100-2-3f2cc326c94d7.mp3",
-          "type": "audio/mpeg",
-          "date": "2026-11-24T20:12:22+00:00",
-          "duration": "00:29:42"
         }
       ]
     },
