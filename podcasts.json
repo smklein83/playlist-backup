@@ -1,10 +1,18 @@
 {
-  "updated": 1798117951,
+  "updated": 1798151286,
   "shows": [
     {
       "name": "The AI Daily Brief",
       "feed": "https://anchor.fm/s/f7cac464/podcast/rss",
       "episodes": [
+        {
+          "kind": "audio",
+          "title": "6 Things to Build With AI Before 2027",
+          "src": "https://anchor.fm/s/f7cac464/podcast/play/132137654/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-24%2F440420721-44100-2-1601c27bae657.mp3",
+          "type": "audio/mpeg",
+          "date": "2026-12-24T17:00:01+00:00",
+          "duration": "00:43:10"
+        },
         {
           "kind": "audio",
           "title": "The Coming Two-Tier AI Economy",
@@ -196,14 +204,6 @@
           "type": "audio/mpeg",
           "date": "2026-11-26T15:00:00+00:00",
           "duration": "00:19:39"
-        },
-        {
-          "kind": "audio",
-          "title": "AI's Difficult Conversations",
-          "src": "https://anchor.fm/s/f7cac464/podcast/play/130122747/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-25%2F437646451-44100-2-5bfe36b839b42.mp3",
-          "type": "audio/mpeg",
-          "date": "2026-11-25T21:41:57+00:00",
-          "duration": "00:27:58"
         }
       ]
     },
