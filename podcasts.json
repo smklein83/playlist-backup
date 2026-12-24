@@ -1,5 +1,5 @@
 {
-  "updated": 1798065187,
+  "updated": 1798087766,
   "shows": [
     {
       "name": "The AI Daily Brief",
@@ -213,6 +213,14 @@
       "episodes": [
         {
           "kind": "audio",
+          "title": "Hugging Face CEO: Inside the OpenAI Hack, Selling to Nvidia & Fighting for Open Source",
+          "src": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/allinchamathjason/FAUDIO_Clement_INT.mp3?dest-id=1928300",
+          "type": "audio/mpeg",
+          "date": "2026-12-24T04:08:00+00:00",
+          "duration": "53:47"
+        },
+        {
+          "kind": "audio",
           "title": "Lutnick Testifies, Market Rallies, RSI Potential, Buffett's Leaked Will",
           "src": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/allinchamathjason/ALLIN-E301_Ch.mp3?dest-id=1928300",
           "type": "audio/mpeg",
@@ -402,14 +410,6 @@
           "type": "audio/mpeg",
           "date": "2026-09-23T23:00:00+00:00",
           "duration": "25:30"
-        },
-        {
-          "kind": "audio",
-          "title": "Steve Hilton & Spencer Pratt: Fixing California, Cheaper Gas, Ballot Fraud & CA Republicans",
-          "src": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/allinchamathjason/HilstonPratt_AIS26_AUDIO_v200.mp3?dest-id=1928300",
-          "type": "audio/mpeg",
-          "date": "2026-09-23T01:44:00+00:00",
-          "duration": "55:44"
         }
       ]
     },
