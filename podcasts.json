@@ -1,10 +1,18 @@
 {
-  "updated": 1798375120,
+  "updated": 1798408338,
   "shows": [
     {
       "name": "The AI Daily Brief",
       "feed": "https://anchor.fm/s/f7cac464/podcast/rss",
       "episodes": [
+        {
+          "kind": "audio",
+          "title": "The 10 Most Important AI Stories of 2026",
+          "src": "https://anchor.fm/s/f7cac464/podcast/play/132348109/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-27%2F440690409-44100-2-1932ef3c73e018.mp3",
+          "type": "audio/mpeg",
+          "date": "2026-12-27T13:06:20+00:00",
+          "duration": "00:25:38"
+        },
         {
           "kind": "audio",
           "title": "6 Things to Build With AI Before 2027",
@@ -196,14 +204,6 @@
           "type": "audio/mpeg",
           "date": "2026-11-27T18:00:01+00:00",
           "duration": "00:27:17"
-        },
-        {
-          "kind": "audio",
-          "title": "How Anthropic Went From Anti-Product to $81B a Year",
-          "src": "https://anchor.fm/s/f7cac464/podcast/play/130104672/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-25%2F437622914-44100-2-85d3ae3be3d62.mp3",
-          "type": "audio/mpeg",
-          "date": "2026-11-26T15:00:00+00:00",
-          "duration": "00:19:39"
         }
       ]
     },
