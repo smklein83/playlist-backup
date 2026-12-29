@@ -1,5 +1,5 @@
 {
-  "updated": 1798507681,
+  "updated": 1798554640,
   "shows": [
     {
       "name": "The AI Daily Brief",
@@ -417,6 +417,14 @@
       "name": "The Ezra Klein Show",
       "feed": "https://feeds.simplecast.com/kEKXbjuJ",
       "episodes": [
+        {
+          "kind": "audio",
+          "title": "Best Of: The More You Study Consciousness, the Weirder It Gets",
+          "src": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/tracking.swap.fm/track/4jdbJYYRKqK96EGqOzQb/nyt.simplecastaudio.com/3026b665-46df-4d18-98e9-d1ce16bbb1df/episodes/7181fd90-fca2-424b-b172-a7e4eb13edeb/audio/128/default.mp3?aid=rss_feed&awCollectionId=3026b665-46df-4d18-98e9-d1ce16bbb1df&awEpisodeId=7181fd90-fca2-424b-b172-a7e4eb13edeb&feed=kEKXbjuJ",
+          "type": "audio/mpeg",
+          "date": "2026-12-29T10:00:00+00:00",
+          "duration": "01:28:22"
+        },
         {
           "kind": "audio",
           "title": "A Philosophy of Attention That Is Changing How I Live",
@@ -878,7 +886,7 @@
         {
           "kind": "audio",
           "title": "Sergey Levine – Will we unlock general-purpose robotics in 2027?",
-          "src": "https://api.substack.com/feed/podcast/230458923/0ecfe437405b853df27db74ebbda5dbe.mp3",
+          "src": "https://api.substack.com/feed/podcast/230458923/e9af924b05ec2e55b8b23e06201b9747.mp3",
           "type": "audio/mpeg",
           "date": "2026-12-22T17:17:06+00:00",
           "duration": "4246"
