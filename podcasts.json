@@ -1,10 +1,18 @@
 {
-  "updated": 1798471894,
+  "updated": 1798507681,
   "shows": [
     {
       "name": "The AI Daily Brief",
       "feed": "https://anchor.fm/s/f7cac464/podcast/rss",
       "episodes": [
+        {
+          "kind": "audio",
+          "title": "Debating 2027 AI Predictions with Kevin Roose",
+          "src": "https://anchor.fm/s/f7cac464/podcast/play/132427652/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-28%2F440801402-44100-2-6aeea8435db828.mp3",
+          "type": "audio/mpeg",
+          "date": "2026-12-28T18:00:01+00:00",
+          "duration": "00:55:25"
+        },
         {
           "kind": "audio",
           "title": "The 10 Most Important AI Stories of 2026",
@@ -196,14 +204,6 @@
           "type": "audio/mpeg",
           "date": "2026-11-29T12:33:46+00:00",
           "duration": "00:22:22"
-        },
-        {
-          "kind": "audio",
-          "title": "AI is Too Big to Fail",
-          "src": "https://anchor.fm/s/f7cac464/podcast/play/130211103/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-27%2F437768288-44100-2-88439098df2f68.mp3",
-          "type": "audio/mpeg",
-          "date": "2026-11-27T18:00:01+00:00",
-          "duration": "00:27:17"
         }
       ]
     },
