@@ -1,10 +1,18 @@
 {
-  "updated": 1798637915,
+  "updated": 1798674414,
   "shows": [
     {
       "name": "The AI Daily Brief",
       "feed": "https://anchor.fm/s/f7cac464/podcast/rss",
       "episodes": [
+        {
+          "kind": "audio",
+          "title": "A 2027 AI Strategy Playbook for Your Team",
+          "src": "https://anchor.fm/s/f7cac464/podcast/play/132650455/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-30%2F441090167-44100-2-35d6e25b512988.mp3",
+          "type": "audio/mpeg",
+          "date": "2026-12-30T19:42:23+00:00",
+          "duration": "01:02:34"
+        },
         {
           "kind": "audio",
           "title": "How I Use AI Now vs. a Year Ago",
@@ -196,14 +204,6 @@
           "type": "audio/mpeg",
           "date": "2026-12-01T20:40:31+00:00",
           "duration": "00:30:20"
-        },
-        {
-          "kind": "audio",
-          "title": "AI Acceleration Controversies",
-          "src": "https://anchor.fm/s/f7cac464/podcast/play/130403137/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-30%2F438028222-44100-2-9e5a9cc9efcb28.mp3",
-          "type": "audio/mpeg",
-          "date": "2026-11-30T20:11:05+00:00",
-          "duration": "00:26:25"
         }
       ]
     },
@@ -211,6 +211,14 @@
       "name": "All-In",
       "feed": "https://rss.libsyn.com/shows/254861/destinations/1928300.xml",
       "episodes": [
+        {
+          "kind": "audio",
+          "title": "All-In's 2026 Bestie Awards and Reactions to the US bombing Cuba",
+          "src": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/allinchamathjason/ALLIN-E302_Ch.mp3?dest-id=1928300",
+          "type": "audio/mpeg",
+          "date": "2026-12-30T20:05:00+00:00",
+          "duration": "01:20:37"
+        },
         {
           "kind": "audio",
           "title": "Hugging Face CEO: Inside the OpenAI Hack, Selling to Nvidia & Fighting for Open Source",
@@ -402,14 +410,6 @@
           "type": "audio/mpeg",
           "date": "2026-09-26T02:02:00+00:00",
           "duration": "01:34:24"
-        },
-        {
-          "kind": "audio",
-          "title": "Luca Ferrari, Bending Spoons CEO: The $40K Origin Story, Buying Product-Market Fit & Why Private Equity Can't Compete",
-          "src": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/allinchamathjason/Luca_Ferrari_AIS26_AUDIO_v88.mp3?dest-id=1928300",
-          "type": "audio/mpeg",
-          "date": "2026-09-23T23:00:00+00:00",
-          "duration": "25:30"
         }
       ]
     },
@@ -886,7 +886,7 @@
         {
           "kind": "audio",
           "title": "Sergey Levine – Will we unlock general-purpose robotics in 2027?",
-          "src": "https://api.substack.com/feed/podcast/230458923/e9af924b05ec2e55b8b23e06201b9747.mp3",
+          "src": "https://api.substack.com/feed/podcast/230458923/61e51348be7927abf618e6b17e2603cb.mp3",
           "type": "audio/mpeg",
           "date": "2026-12-22T17:17:06+00:00",
           "duration": "4246"
