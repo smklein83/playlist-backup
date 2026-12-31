@@ -1,10 +1,18 @@
 {
-  "updated": 1798725147,
+  "updated": 1798758490,
   "shows": [
     {
       "name": "The AI Daily Brief",
       "feed": "https://anchor.fm/s/f7cac464/podcast/rss",
       "episodes": [
+        {
+          "kind": "audio",
+          "title": "15 AI Ideas That Will Define 2027",
+          "src": "https://anchor.fm/s/f7cac464/podcast/play/132722671/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-31%2F441185238-44100-2-f22b9a2523d828.mp3",
+          "type": "audio/mpeg",
+          "date": "2026-12-31T17:00:00+00:00",
+          "duration": "00:25:40"
+        },
         {
           "kind": "audio",
           "title": "A 2027 AI Strategy Playbook for Your Team",
@@ -196,14 +204,6 @@
           "type": "audio/mpeg",
           "date": "2026-12-02T19:46:33+00:00",
           "duration": "00:30:27"
-        },
-        {
-          "kind": "audio",
-          "title": "OpenAI Says the Future Must Stay in Human Hands",
-          "src": "https://anchor.fm/s/f7cac464/podcast/play/130474180/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-1%2F438127050-44100-2-9bb14fe71d8b78.mp3",
-          "type": "audio/mpeg",
-          "date": "2026-12-01T20:40:31+00:00",
-          "duration": "00:30:20"
         }
       ]
     },
